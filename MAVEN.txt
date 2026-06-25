@@ -1,0 +1,79 @@
+BUILD:
+=======
+src --- > main --- > java
+
+POM.XML
+
+g
+a
+v
+
+Java --- > Maven
+
+python --- > pybuild
+
+.net ----> Msbuild
+
+npm
+
+Ant
+
+Graddle
+
+
+MAVEN:
+=======
+
+Install java --> jdk ,, jre
+
+sudo apt install default-jdk -y  (java 21)
+
+sudo apt install openjdk-11-jdk -y
+
+java --version
+
+sudo apt install maven -y
+
+Maven lifecycle:
+================
+
+validate
+
+clean
+
+compile
+
+test
+
+package  ------> flipkart.jar,, flipkart.war,, flipkart.ear
+
+install
+
+deploy
+
+Tomcat (webapps)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
